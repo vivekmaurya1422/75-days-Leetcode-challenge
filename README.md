@@ -163,4 +163,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0897-increasing-order-search-tree](https://github.com/vivekmaurya1422/75-days-Leetcode-challenge/tree/master/0897-increasing-order-search-tree) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/vivekmaurya1422/75-days-Leetcode-challenge/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
